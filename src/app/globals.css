@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+  --color-terminal: #33ff33;
+  --color-terminal-dim: #1a9e1a;
+  --color-terminal-dark: #0a3d0a;
+  --color-surface: #0c0c0c;
+  --color-surface-alt: #141414;
+  --color-surface-border: #1e1e1e;
+  --color-muted: #6b6b6b;
+}
+
+body {
+  background-color: var(--color-surface);
+  color: #e0e0e0;
+}
+
+::selection {
+  background-color: var(--color-terminal-dark);
+  color: var(--color-terminal);
+}
